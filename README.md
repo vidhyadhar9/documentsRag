@@ -35,11 +35,15 @@ and query on it
 
 Project :
 
+phase 1 -->Indexing
 Create our knowledge base
 Document loading
 chunking
-create embeddings
-store the embeddings into our vector DB
+create embeddings (used gemini free api keys )
+store the embeddings into our vector DB (used Qudrant vector DB)
+
+phase 2 --> quering/searching
+
 create query 
 convert the query into embeddings
 Retrive the relevant chunks from Vector DB
